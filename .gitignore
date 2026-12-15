@@ -1,0 +1,5 @@
+build/
+data/*.bin
+data/*.part
+.DS_Store
+compiler/
