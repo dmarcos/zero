@@ -1,7 +1,8 @@
 # zero
 
-A 3D scene on an RTX 5090, on a Mac, over USB, from scratch. No Metal, OpenGL, WebGL, CUDA runtime, engine or
-libraries: the program contains the GPU's driver. It needs no kernel extension either, all of it is one normal process.
+A 3D scene on an RTX 5090, on a Mac, over USB, from scratch.
+
+No three.js, no WebGL, no Browser, no engine, no libraries, no Rust, no OpenGL, no Metal, no CUDA runtime, no driver: the program contains the GPU's driver. It needs no kernel extension either, all of it is one normal process.
 
 ## What you need
 
